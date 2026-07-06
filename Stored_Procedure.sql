@@ -1,0 +1,9 @@
+-- GO
+-- CREATE PROCEDURE usp_write_watermark @LastModifiedtime INT, @TableName VARCHAR(100)
+-- AS
+-- BEGIN
+--     UPDATE watermark_table
+--     SET WatermarkValue = @LastModifiedtime
+--     WHERE TableName = @TableName;
+-- END
+-- GO
